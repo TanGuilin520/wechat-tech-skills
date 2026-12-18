@@ -1,0 +1,5 @@
+interface:
+  display_name: "Humanizer-zh"
+  short_description: "Remove AI-style filler and templates from Chinese text while preserving facts and voice"
+policy:
+  allow_implicit_invocation: false

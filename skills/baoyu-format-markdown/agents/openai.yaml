@@ -1,0 +1,5 @@
+interface:
+  display_name: "Baoyu Format Markdown"
+  short_description: "Beautify Markdown layout, headings, titles, summaries, and CJK typography"
+policy:
+  allow_implicit_invocation: false

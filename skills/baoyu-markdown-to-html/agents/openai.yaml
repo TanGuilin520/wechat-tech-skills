@@ -1,0 +1,5 @@
+interface:
+  display_name: "Baoyu Markdown to HTML"
+  short_description: "Convert Markdown with math, code, and Mermaid diagrams into WeChat-compatible styled HTML"
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,5 @@
+interface:
+  display_name: "WeChat Tech Writer"
+  short_description: "Write hardcore robotics/AI/control/navigation WeChat science-communication articles"
+policy:
+  allow_implicit_invocation: false
